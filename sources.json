@@ -1,0 +1,221 @@
+{
+  "title": "Crypto and Web3",
+  "sources": [
+    {
+      "id": "defillama",
+      "name": "DefiLlama",
+      "operator": "DefiLlama",
+      "role": "aggregator",
+      "holds": "Value locked, volumes, fees, stablecoins and recorded hacks across chains",
+      "docs": "https://defillama.com/docs/api",
+      "open_url": "https://api.llama.fi/v2/chains",
+      "checked": {
+        "on": "2026-12-25",
+        "of": [
+          "https://defillama.com/docs/api",
+          "https://api.llama.fi/v2/chains"
+        ],
+        "docs": 200,
+        "open_url": 200
+      }
+    },
+    {
+      "id": "dune",
+      "name": "Dune",
+      "operator": "Dune Analytics",
+      "role": "aggregator",
+      "holds": "SQL queries over decoded blockchain data",
+      "docs": "https://docs.dune.com/api-reference/overview/introduction",
+      "open_url": null,
+      "checked": {
+        "on": "2026-12-25",
+        "of": [
+          "https://docs.dune.com/api-reference/overview/introduction",
+          null
+        ],
+        "docs": 200,
+        "open_url": null
+      }
+    },
+    {
+      "id": "1inch",
+      "name": "1inch",
+      "operator": "1inch Network",
+      "role": "aggregator",
+      "holds": "Swap quotes and routes across exchanges",
+      "docs": "https://business.1inch.com/portal/documentation",
+      "open_url": null,
+      "checked": {
+        "on": "2026-12-25",
+        "of": [
+          "https://business.1inch.com/portal/documentation",
+          null
+        ],
+        "docs": 200,
+        "open_url": null
+      }
+    },
+    {
+      "id": "cow-swap",
+      "name": "CoW Protocol",
+      "operator": "CoW DAO",
+      "role": "aggregator",
+      "holds": "Batch-auction orders, quotes and settlements",
+      "docs": "https://docs.cow.fi/",
+      "open_url": "https://api.cow.fi/mainnet/api/v1/version",
+      "checked": {
+        "on": "2026-12-25",
+        "of": [
+          "https://docs.cow.fi/",
+          "https://api.cow.fi/mainnet/api/v1/version"
+        ],
+        "docs": 200,
+        "open_url": 200
+      }
+    },
+    {
+      "id": "jupiter",
+      "name": "Jupiter",
+      "operator": "Jupiter",
+      "role": "aggregator",
+      "holds": "Swap quotes and token data on Solana",
+      "docs": "https://dev.jup.ag/",
+      "open_url": "https://api.jup.ag/tokens/v2/search?query=SOL",
+      "checked": {
+        "on": "2026-12-25",
+        "of": [
+          "https://dev.jup.ag/",
+          "https://api.jup.ag/tokens/v2/search?query=SOL"
+        ],
+        "docs": 200,
+        "open_url": 200
+      }
+    },
+    {
+      "id": "ethereum-eips",
+      "name": "Ethereum Improvement Proposals",
+      "operator": "Ethereum community",
+      "role": "authority",
+      "holds": "Standards for the Ethereum protocol",
+      "docs": "https://eips.ethereum.org/",
+      "open_url": "https://raw.githubusercontent.com/ethereum/EIPs/master/README.md",
+      "checked": {
+        "on": "2026-12-25",
+        "of": [
+          "https://eips.ethereum.org/",
+          "https://raw.githubusercontent.com/ethereum/EIPs/master/README.md"
+        ],
+        "docs": 200,
+        "open_url": 200
+      }
+    },
+    {
+      "id": "ethereum-ercs",
+      "name": "Ethereum application standards (ERCs)",
+      "operator": "Ethereum community",
+      "role": "authority",
+      "holds": "Token, wallet and contract interface standards",
+      "docs": "https://github.com/ethereum/ERCs",
+      "open_url": "https://raw.githubusercontent.com/ethereum/ERCs/master/README.md",
+      "checked": {
+        "on": "2026-12-25",
+        "of": [
+          "https://github.com/ethereum/ERCs",
+          "https://raw.githubusercontent.com/ethereum/ERCs/master/README.md"
+        ],
+        "docs": 200,
+        "open_url": 200
+      }
+    },
+    {
+      "id": "bitcoin-bips",
+      "name": "Bitcoin Improvement Proposals",
+      "operator": "Bitcoin community",
+      "role": "authority",
+      "holds": "Design documents for Bitcoin",
+      "docs": "https://github.com/bitcoin/bips",
+      "open_url": "https://raw.githubusercontent.com/bitcoin/bips/master/README.mediawiki",
+      "checked": {
+        "on": "2026-12-25",
+        "of": [
+          "https://github.com/bitcoin/bips",
+          "https://raw.githubusercontent.com/bitcoin/bips/master/README.mediawiki"
+        ],
+        "docs": 200,
+        "open_url": 200
+      }
+    },
+    {
+      "id": "mempool-space",
+      "name": "mempool.space",
+      "operator": "Mempool Open Source Project",
+      "role": "aggregator",
+      "holds": "Bitcoin blocks, unconfirmed transactions and fee estimates",
+      "docs": "https://mempool.space/docs/api/rest",
+      "open_url": "https://mempool.space/api/v1/fees/recommended",
+      "checked": {
+        "on": "2026-12-25",
+        "of": [
+          "https://mempool.space/docs/api/rest",
+          "https://mempool.space/api/v1/fees/recommended"
+        ],
+        "docs": 200,
+        "open_url": 200
+      }
+    },
+    {
+      "id": "coingecko",
+      "name": "CoinGecko",
+      "operator": "CoinGecko",
+      "role": "aggregator",
+      "holds": "Prices, volumes and metadata for tokens and exchanges",
+      "docs": "https://docs.coingecko.com/",
+      "open_url": "https://api.coingecko.com/api/v3/ping",
+      "checked": {
+        "on": "2026-12-25",
+        "of": [
+          "https://docs.coingecko.com/",
+          "https://api.coingecko.com/api/v3/ping"
+        ],
+        "docs": 200,
+        "open_url": 200
+      }
+    },
+    {
+      "id": "ofac-sdn",
+      "name": "OFAC sanctions list",
+      "operator": "US Treasury",
+      "role": "authority",
+      "holds": "Sanctioned parties, including listed digital currency addresses",
+      "docs": "https://ofac.treasury.gov/sanctions-list-service",
+      "open_url": "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV",
+      "checked": {
+        "on": "2026-12-25",
+        "of": [
+          "https://ofac.treasury.gov/sanctions-list-service",
+          "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV"
+        ],
+        "docs": 200,
+        "open_url": 200
+      }
+    },
+    {
+      "id": "sec-edgar",
+      "name": "SEC EDGAR",
+      "operator": "US Securities and Exchange Commission",
+      "role": "authority",
+      "holds": "Company and fund filings, including digital asset issuers",
+      "docs": "https://www.sec.gov/search-filings/edgar-application-programming-interfaces",
+      "open_url": "https://data.sec.gov/submissions/CIK0001679788.json",
+      "checked": {
+        "on": "2026-12-25",
+        "of": [
+          "https://www.sec.gov/search-filings/edgar-application-programming-interfaces",
+          "https://data.sec.gov/submissions/CIK0001679788.json"
+        ],
+        "docs": 200,
+        "open_url": 200
+      }
+    }
+  ]
+}
