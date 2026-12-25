@@ -10,7 +10,7 @@
       "docs": "https://defillama.com/docs/api",
       "open_url": "https://api.llama.fi/v2/chains",
       "checked": {
-        "on": "2026-12-24",
+        "on": "2026-12-25",
         "docs": 200,
         "open_url": 200
       }
@@ -24,7 +24,7 @@
       "docs": "https://docs.dune.com/api-reference/overview/introduction",
       "open_url": null,
       "checked": {
-        "on": "2026-12-24",
+        "on": "2026-12-25",
         "docs": 200,
         "open_url": null
       }
@@ -38,7 +38,7 @@
       "docs": "https://business.1inch.com/portal/documentation",
       "open_url": null,
       "checked": {
-        "on": "2026-12-24",
+        "on": "2026-12-25",
         "docs": 200,
         "open_url": null
       }
@@ -52,7 +52,7 @@
       "docs": "https://docs.cow.fi/",
       "open_url": "https://api.cow.fi/mainnet/api/v1/version",
       "checked": {
-        "on": "2026-12-24",
+        "on": "2026-12-25",
         "docs": 200,
         "open_url": 200
       }
@@ -64,11 +64,11 @@
       "role": "aggregator",
       "holds": "Swap quotes and token data on Solana",
       "docs": "https://dev.jup.ag/",
-      "open_url": null,
+      "open_url": "https://api.jup.ag/tokens/v2/search?query=SOL",
       "checked": {
-        "on": "2026-12-24",
+        "on": "2026-12-25",
         "docs": 200,
-        "open_url": null
+        "open_url": 200
       }
     },
     {
@@ -80,7 +80,7 @@
       "docs": "https://eips.ethereum.org/",
       "open_url": "https://raw.githubusercontent.com/ethereum/EIPs/master/README.md",
       "checked": {
-        "on": "2026-12-24",
+        "on": "2026-12-25",
         "docs": 200,
         "open_url": 200
       }
@@ -94,7 +94,7 @@
       "docs": "https://github.com/ethereum/ERCs",
       "open_url": "https://raw.githubusercontent.com/ethereum/ERCs/master/README.md",
       "checked": {
-        "on": "2026-12-24",
+        "on": "2026-12-25",
         "docs": 200,
         "open_url": 200
       }
@@ -108,7 +108,7 @@
       "docs": "https://github.com/bitcoin/bips",
       "open_url": "https://raw.githubusercontent.com/bitcoin/bips/master/README.mediawiki",
       "checked": {
-        "on": "2026-12-24",
+        "on": "2026-12-25",
         "docs": 200,
         "open_url": 200
       }
@@ -122,7 +122,7 @@
       "docs": "https://mempool.space/docs/api/rest",
       "open_url": "https://mempool.space/api/v1/fees/recommended",
       "checked": {
-        "on": "2026-12-24",
+        "on": "2026-12-25",
         "docs": 200,
         "open_url": 200
       }
@@ -136,7 +136,7 @@
       "docs": "https://docs.coingecko.com/",
       "open_url": "https://api.coingecko.com/api/v3/ping",
       "checked": {
-        "on": "2026-12-24",
+        "on": "2026-12-25",
         "docs": 200,
         "open_url": 200
       }
@@ -150,7 +150,7 @@
       "docs": "https://ofac.treasury.gov/sanctions-list-service",
       "open_url": "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV",
       "checked": {
-        "on": "2026-12-24",
+        "on": "2026-12-25",
         "docs": 200,
         "open_url": 200
       }
@@ -164,7 +164,7 @@
       "docs": "https://www.sec.gov/search-filings/edgar-application-programming-interfaces",
       "open_url": "https://data.sec.gov/submissions/CIK0001679788.json",
       "checked": {
-        "on": "2026-12-24",
+        "on": "2026-12-25",
         "docs": 200,
         "open_url": 200
       }
